@@ -1,1 +1,3 @@
 Welcome to the https://github.com/Cristie/vsts-task-lib[vsts-task-lib] Wiki.
+
+Copyright(c) Christine Sindelar. All Rights Reserved.
